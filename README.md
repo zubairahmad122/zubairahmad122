@@ -20,5 +20,5 @@ I build production-ready web and mobile applications using Node.js, TypeScript, 
 - Actively building independent web and mobile products while expanding my backend and cloud architecture skills.
 
 **Find me**
-- Portfolio: [zubair-frontend-portfolio-sooty.vercel.app](https://zubair-frontend-portfolio-sooty.vercel.app)
+- Portfolio: [zubair-frontend-portfolio-sooty.vercel.app](https://zubair-fullstack-portfolio.vercel.app/)
 - LinkedIn: [linkedin.com/in/zubairahmad-dev](https://www.linkedin.com/in/zubairahmad-dev/)
