@@ -1,24 +1,69 @@
-### Hi, I'm Zubair — Full-Stack Developer
+# Hi, I'm Zubair Ahmad 👋
 
-I build production-ready web and mobile applications using Node.js, TypeScript, React, and Next.js. I have nearly 3 years of experience delivering scalable backend APIs, integrating databases, and crafting responsive user interfaces for international clients.
+### AI Agent Engineer | Python · JavaScript · TypeScript · LangGraph · LangChain · RAG
 
-**Core Stack**
-- **Backend & Databases:** Node.js, Express.js, PostgreSQL, MongoDB, REST APIs, Firebase, Supabase
-- **Frontend:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Vue.js, Nuxt.js
-- **Mobile:** React Native, Expo
-- **Tools & Testing:** Git, Docker (learning), Vercel, Playwright, Vitest
+Software Developer with **3+ years of professional software development experience** building production web and mobile applications. I also build LLM-powered applications and agent workflows, with hands-on experience in **Python, LangGraph, LangChain, tool calling, RAG, embeddings, vector search, and PostgreSQL**.
 
-**Selected Work**
-- **Well Mode** — Published Android wellness app built with React Native, Expo, TypeScript, and Firebase. Features secure authentication, RevenueCat subscriptions, and 224+ automated tests.
-- **Stache Cups** — Real-time 2D/3D product customizer built with Vue, Nuxt.js, Three.js, Konva.js, and Shopify API integrations.
-- **Line Skip** — Production CRM application featuring reusable TypeScript components and complex REST API integrations.
-- **[Ecommerce Frontend](https://github.com/zubairahmad122/Ecommerce_Fronted)** — Ecommerce application with product browsing, cart, and full API integration. 
-  [Live Demo](https://ecommerce-fronted-psi.vercel.app/) *(Note: Backend uses a free Railway deployment, so the first request may take a moment to wake up).*
+I enjoy building practical AI products that combine reliable agent orchestration, persistent memory, backend systems, and clean user experiences.
 
-**Currently**
-- Open to Full-Stack, MERN Stack, and Software Engineer opportunities.
-- Actively building independent web and mobile products while expanding my backend and cloud architecture skills.
+---
 
-**Find me**
-- Portfolio: [zubair-frontend-portfolio-sooty.vercel.app](https://zubair-fullstack-portfolio.vercel.app/)
-- LinkedIn: [linkedin.com/in/zubairahmad-dev](https://www.linkedin.com/in/zubairahmad-dev/)
+## 🤖 Featured AI Project
+
+### [Agent Adda — Multi-Model AI Chat Application](https://github.com/zubairahmad122/Agent-Adda)
+
+A multi-model chat application built with **Next.js, TypeScript, LangGraph, and PostgreSQL**.
+
+- Orchestrates Gemini and Grok responses through a **LangGraph state graph**.
+- Uses **Tavily** for live web search and tool calling.
+- Persists conversations with LangGraph's **PostgreSQL checkpointer**.
+- Implements user-specific long-term memory with **Gemini Embedding 2**, embeddings, and vector retrieval.
+- Streams responses token by token and supports authenticated private threads, profile management, and memory controls.
+
+**[▶ Watch the Loom Demo](https://www.loom.com/share/7fe20cf4c813411f80dbef366c997a84)**
+
+---
+
+## 🧰 Technical Skills
+
+**AI & Agent Engineering**  
+Python, LangGraph, LangChain, AI Agents, Tool Calling, MCP, OpenAI API, Gemini, Grok, Prompt Engineering
+
+**RAG & Vector Search**  
+Retrieval-Augmented Generation, Embeddings, Semantic Search, Vector Databases, pgvector, Long-Term AI Memory
+
+**Backend & Databases**  
+FastAPI, Node.js, Express.js, REST APIs, PostgreSQL, Neon, Prisma, Supabase, MongoDB, Firebase
+
+**Frontend & Mobile**  
+JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt.js, React Native, Expo, Redux Toolkit, Zustand, Tailwind CSS
+
+**Tools & Infrastructure**  
+Docker, Tavily, Git, GitHub Actions, Vercel, Playwright, Vitest
+
+---
+
+## 🚀 Selected Work
+
+- **Agent Adda** — Multi-model AI chat with LangGraph orchestration, web-search tools, persistent conversations, and retrieval-based long-term memory.
+- **Well Mode** — Published mobile wellness app built with React Native, Expo, TypeScript, Firebase, and RevenueCat; includes authentication, Firestore sync, subscriptions, and notifications.
+- **Kaptro Video Editor** — Published Android video editor built with React Native and Expo.
+- **Stache Cups** — Real-time 2D/3D product customizer built with Nuxt.js, Three.js, Konva.js, and Shopify integrations.
+- **LineSkip CRM** — Multi-route CRM dashboard for customer management, campaigns, loyalty, messaging, and reporting.
+
+---
+
+## 💼 Professional Background
+
+- **3+ years** building and shipping production software.
+- Delivered features across **10+ client applications** in e-commerce, CRM, and SaaS.
+- Experience collaborating with product, design, backend, and QA teams.
+- Open to **AI Agent Engineer, Generative AI Engineer, and Full-Stack Software Developer** opportunities.
+
+---
+
+## 📫 Connect
+
+- **Portfolio:** [zubair-ahm-portfolio.vercel.app](https://zubair-ahm-portfolio.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/zubairahmad-dev](https://www.linkedin.com/in/zubairahmad-dev/)
+- **Email:** [zubair520548ahm@gmail.com](mailto:zubair520548ahm@gmail.com)
